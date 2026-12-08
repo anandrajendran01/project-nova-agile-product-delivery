@@ -15,7 +15,7 @@
 
 ## 1. Purpose
 
-Project Nova requires financial discipline and forecast transparency without using Project Atlas-style Earned Value Management as the primary delivery-control mechanism.
+Project Nova requires financial discipline and forecast transparency without using predictive Earned Value Management as the primary delivery-control mechanism.
 
 This framework connects:
 
