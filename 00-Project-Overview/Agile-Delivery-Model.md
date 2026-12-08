@@ -259,29 +259,3 @@ Examples may include:
 - Faster defect feedback.
 
 Improvement will be measured through delivery behavior rather than the number of retrospective actions created.
-
----
-
-## 13. Relationship to Project Atlas
-
-Project Atlas demonstrated predictive control around:
-
-- Scope baseline.
-- Integrated schedule.
-- BAC.
-- EVM.
-- Formal change control.
-- Stage-gate deployment.
-
-Project Nova deliberately demonstrates a different management model:
-
-- Stable delivery team.
-- Timeboxed Sprints.
-- Product Backlog adaptation.
-- Empirical forecasting.
-- Product / customer outcomes.
-- Scope trade-offs.
-- Agile release governance.
-- Continuous improvement.
-
-Both approaches maintain governance and financial discipline, but they control different variables.
