@@ -16,239 +16,73 @@
 
 ## 1. Purpose
 
-This document establishes the product boundaries, delivery assumptions, investment authorization and escalation thresholds applicable to Project Nova. Material deviations from these guardrails require review by the designated governance authority.
+Establish the product boundaries, delivery assumptions, authorized investment and escalation thresholds applicable to Nova.
 
 ---
 
 ## 2. Core Assumptions
 
-### Product Context
-
-Nova enhances an existing digital customer self-service experience.
-
-The product area includes capabilities such as:
-
-- Order visibility.
-- Returns and refund transparency.
-- Proactive notifications.
-- Customer preferences.
-- Self-service support.
-- Service-status transparency.
-
-The initiative enhances an existing platform rather than building a completely new product from zero.
-
-### Delivery Horizon
-
-The project runs for approximately six months using twelve two-week sprints.
-
-The delivery cadence is expected to include:
-
-- Ongoing Product Backlog refinement.
-- Sprint Planning.
-- Daily Scrum.
-- Sprint Review.
-- Sprint Retrospective.
-- Continuous integration and testing.
-- Incremental production releases where readiness allows.
-
-### Team Stability
-
-A ten-person cross-functional Scrum team is assumed to remain broadly stable for the delivery period.
-
-Detailed role allocation, RACI-style decision boundaries, and working agreements will be established separately.
-
-### Existing Enterprise Dependencies
-
-Nova depends on existing enterprise capabilities such as:
-
-- Identity and customer profile services.
-- Order-management services.
-- Returns / refund services.
-- Notification infrastructure.
-- Analytics / telemetry.
-- Production support and release-management functions.
-
-These dependencies are not assumed to be under the Scrum team's complete control.
+- Product: enhancement of an existing digital customer self-service platform covering order visibility, returns/refunds, notifications, preferences and service guidance.
+- Horizon: approximately six months, with 12 two-week Sprints (24 weeks). Exact dates and any time outside the Sprint cadence must be confirmed before execution; associated costs must remain within the approved envelope.
+- Team: stable 10-person Scrum Team; refer to the [governance model](../01-Governance/Team-Stakeholder-and-Governance-Model.md) for role allocation.
+- Dependencies: Order Management, Returns/Refund Services, Notification Platform, Identity/Customer Profile, Analytics/Telemetry and enterprise release/support. See the [roadmap and release strategy](../02-Product-Planning/Product-Roadmap-and-Release-Strategy.md) for dependency assumptions and IDs.
 
 ---
 
 ## 3. Investment Guardrail
 
-The approved synthetic investment envelope for the six-month initiative is:
-
-**₹1.25 Crore**
-
-The authorized investment envelope for the six-month initiative is ₹125.00 lakh. The detailed consumption forecast and available investment headroom are maintained in the Sprint Capacity, Cost and Forecast workbook.
-
-The envelope is intended to cover the planned Nova delivery horizon, including:
-
-- Core cross-functional team cost.
-- Product / UX effort.
-- Engineering and quality effort.
-- Platform / cloud consumption attributable to the initiative.
-- Limited specialist support.
-- Release and stabilization effort.
-- Controlled delivery contingency.
-
-A detailed sprint-level cost and capacity model will be established later in the case study.
+The authorized investment envelope is **₹125.00 lakh**. Initial planned consumption is ₹117.00 lakh, leaving ₹8.00 lakh of uncommitted investment headroom. See the [capacity, cost and forecasting framework](../03-Delivery-Management/Capacity-Cost-and-Agile-Forecasting-Framework.md) for cost allocation, forecast logic and escalation thresholds.
 
 ---
 
-## 4. What Is Fixed vs Adaptive
+## 4. Management Guardrails
 
-### Relatively Fixed
-
-The following are treated as management guardrails:
-
-- Six-month delivery horizon.
-- Two-week sprint cadence.
-- Ten-person core team.
-- ₹1.25 Crore investment envelope.
-- Product vision and business outcomes.
-- Mandatory security, privacy, accessibility, and production-control obligations.
-- Major enterprise release constraints.
-
-### Adaptive
-
-The following are expected to evolve:
-
-- Detailed backlog scope.
-- Story sequencing.
-- Epic decomposition.
-- Acceptance-detail refinement.
-- UX design choices.
-- Technical implementation options.
-- Release content within approved product boundaries.
-- Lower-value backlog items.
-
-This distinction is central to Project Nova.
+| Management guardrails | Adaptive elements |
+|---|---|
+| Approximately six-month delivery horizon; two-week Sprint cadence | Detailed backlog scope and sequencing |
+| Stable 10-person core team | Story decomposition and acceptance detail |
+| ₹125.00 lakh investment authorization | UX and technical implementation within enterprise constraints |
+| Product Goal and outcome targets | Release content within agreed product boundaries |
+| Mandatory security, privacy, accessibility and production controls | Deferral or removal of lower-value backlog work |
+| Major enterprise release and external commitments | Phased or earlier release subject to authorization |
 
 ---
 
-## 5. Backlog Change vs Formal Escalation
+## 5. Change Authority and Escalation Thresholds
 
-Normal backlog reprioritization does **not** require formal project change control when it remains within the agreed product boundaries, team capacity, delivery horizon, and investment guardrail.
+The Product Owner may reorder, add, split, remove or defer backlog items within the agreed product, investment and delivery boundaries, in collaboration with Developers as appropriate. During a Sprint, changes to selected work must not endanger the Sprint Goal.
 
-Examples of normal Agile adaptation include:
-
-- Moving a story to a later sprint.
-- Splitting a story.
-- Reordering backlog items.
-- Removing lower-value functionality.
-- Adding a newly discovered story that replaces lower-priority work.
-- Refining acceptance criteria.
-- Adjusting implementation approach.
-
-Formal management escalation is required when a proposed change is expected to materially affect one or more of the following:
-
-- Approved ₹1.25 Crore investment envelope.
-- Six-month delivery horizon.
-- Major external / contractual commitment.
-- Mandatory regulatory, privacy, security, or accessibility obligation.
-- Critical enterprise architecture constraint.
-- Major product objective.
-- Material production / operational risk.
+Escalate forecast breaches of the investment envelope, material delivery-horizon changes, major product-objective or external-commitment changes, enterprise architecture exceptions, mandatory control concerns and material production risks to the designated authority in the [governance model](../01-Governance/Team-Stakeholder-and-Governance-Model.md).
 
 ---
 
-## 6. Financial Governance Assumption
+## 6. Financial Governance
 
-Project Nova does not use Earned Value Management as the primary delivery-control method.
-
-Financial management focuses on:
-
-- Planned versus actual team / delivery cost.
-- Cost per sprint.
-- Forecast cost to complete.
-- Capacity consumption.
-- Investment remaining.
-- Cost of delay where relevant.
-- Value delivered relative to investment.
-- Forecast impact of major scope / dependency decisions.
-
-The objective is to preserve financial discipline without forcing Agile delivery into a fixed-scope predictive control model.
+Track actual cost, forecast remaining cost, total forecast and available headroom. Review financial position at the monthly Product & Investment Review. Refer to the [Sprint Capacity, Cost and Forecast workbook](../03-Delivery-Management/Sprint-Capacity-Cost-and-Forecast.xlsx).
 
 ---
 
-## 7. Delivery Forecasting Assumption
+## 7. Delivery Forecasting
 
-Detailed scope is not promised twelve sprints in advance.
-
-Forecasting will instead use empirical evidence such as:
-
-- Historical velocity.
-- Available capacity.
-- Sprint goal achievement.
-- Carry-over.
-- Backlog burn-up.
-- Throughput.
-- Defect trend.
-- Dependency status.
-- Release readiness.
-- Product-outcome metrics.
-
-Forecasts will become more reliable as the team accumulates delivery evidence.
+Update release forecasts using current backlog scope, Developers’ availability, completed work, Sprint Goal achievement, carry-over, quality and dependencies. See the [forecasting framework](../03-Delivery-Management/Capacity-Cost-and-Agile-Forecasting-Framework.md).
 
 ---
 
-## 8. Product Outcome Assumption
+## 8. Product Outcomes
 
-Nova is not considered successful merely because stories are completed.
-
-The initiative will later define measurable outcomes around customer self-service and digital experience.
-
-Potential outcome categories include:
-
-- Reduction in avoidable customer-service contacts.
-- Increased self-service completion.
-- Reduced abandonment.
-- Improved order-status transparency.
-- Faster returns / refund visibility.
-- Improved notification engagement.
-- Improved customer satisfaction for selected journeys.
-
-[Product Brief and Outcome Framework](./Product-Brief-and-Outcome-Framework.md)
+Product outcomes are assessed against the defined customer and business KPIs. Refer to the [Product Brief and Outcome Framework](./Product-Brief-and-Outcome-Framework.md) for the Product Goal, outcome baselines, targets and measurement responsibilities.
 
 ---
 
-## 9. Release Assumption
+## 9. Release Constraints
 
-A Sprint Review is not automatically a production release.
-
-A potentially releasable Increment may still be subject to:
-
-- Security / privacy controls.
-- Regression testing.
-- Enterprise dependency readiness.
-- Change / release process.
-- Production readiness.
-- Operational support readiness.
-- Feature flags or phased rollout.
-
-Nova therefore distinguishes:
-
-**Sprint completion → Increment readiness → Release decision → Production rollout**
+Release scope and timing are subject to Increment quality, security/privacy and accessibility controls, enterprise dependency readiness, operational support and production authorization. Refer to the [release strategy](../02-Product-Planning/Product-Roadmap-and-Release-Strategy.md).
 
 ---
 
-## 10. Agile Governance Principle
+## 10. Governance
 
-Project Nova follows a product-oriented governance model.
-
-The Product Owner owns backlog ordering and value prioritization within agreed boundaries.
-
-The Scrum Team owns the Sprint Backlog and delivery approach.
-
-The Scrum Master / Agile Delivery Lead facilitates flow, removes impediments, supports empirical improvement, and provides transparent delivery reporting.
-
-Senior stakeholders govern:
-
-- Investment.
-- Product outcomes.
-- Material risks.
-- Major dependencies.
-- Release commitments.
-- Decisions outside normal team authority.
+Decision rights, stakeholder engagement, escalation and governance cadence are maintained in the [Team, Stakeholder and Governance Model](../01-Governance/Team-Stakeholder-and-Governance-Model.md).
 
 ---
 
