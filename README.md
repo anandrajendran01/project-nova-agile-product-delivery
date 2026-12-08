@@ -82,19 +82,6 @@ Definition of Done, test automation, defect governance, non-functional acceptanc
 **Continuous Improvement**  
 Retrospectives, root-cause analysis, flow improvements, working agreements, and measurable delivery improvement.
 
-## Portfolio Objectives
-
-Project Nova is intended to demonstrate capabilities relevant to:
-
-- Senior Project Manager
-- Technical Program Manager
-- Program Manager
-- Agile Delivery Manager
-- Senior Scrum Master
-- Delivery Lead
-
-It complements Project Atlas by demonstrating adaptive delivery rather than predictive / Waterfall project control.
-
 ## Portfolio Disclaimer
 
 This is an **independent portfolio case study** created to demonstrate practical Project, Program, and Agile Delivery Management knowledge.
