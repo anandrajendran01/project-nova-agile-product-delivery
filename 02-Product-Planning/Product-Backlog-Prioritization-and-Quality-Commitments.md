@@ -292,18 +292,3 @@ Backlog health will be monitored using indicators such as:
 - technical / quality capacity visibility.
 
 Backlog health is not measured by having hundreds of fully specified stories.
-
----
-
-## 12. Relationship to Future Commits
-
-Commit #7 will introduce:
-
-- Team capacity.
-- Sprint cost.
-- financial consumption.
-- initial delivery forecast.
-
-Commit #8 will then use the ordered backlog to simulate actual Sprint 1–2 execution.
-
-From that point onward, backlog order and release forecasts will be allowed to change based on real delivery evidence.
