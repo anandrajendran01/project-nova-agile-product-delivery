@@ -88,54 +88,20 @@ The hypothesis will be tested through product metrics rather than assumed true b
 
 ## 6. Product Outcome Metrics
 
-The following baselines and targets are synthetic planning assumptions.
+| KPI | Metric | Synthetic baseline | Six-month target | Business objective |
+|---|---|---:|---:|---|
+| KPI-001 | Targeted self-service journey completion | 62% | ≥75% | Improve digital resolution |
+| KPI-002 | Assisted-service contact rate for targeted journeys | 18.5% | ≤13.5% | Reduce assisted-service demand |
+| KPI-003 | Return/refund self-service completion | 64% | ≥80% | Improve independent journey completion |
+| KPI-004 | Targeted journey abandonment | 23% | ≤14% | Reduce customer friction |
+| KPI-005 | Targeted journey CSAT | 3.7/5 | ≥4.2/5 | Improve experience satisfaction |
+| KPI-006 | Proactive notification engagement | 38% | ≥50% | Improve communication effectiveness |
 
-| KPI | Synthetic Baseline | Six-Month Target | Direction |
-|---|---:|---:|---|
-| Targeted self-service journey completion | 62% | ≥75% | Higher is better |
-| Assisted-service contact rate for targeted journeys | 18.5% | ≤13.5% | Lower is better |
-| Return / refund self-service completion | 64% | ≥80% | Higher is better |
-| Targeted journey abandonment | 23% | ≤14% | Lower is better |
-| Targeted journey CSAT | 3.7 / 5 | ≥4.2 / 5 | Higher is better |
-| Proactive notification engagement | 38% | ≥50% | Higher is better |
-
-These targets are intended to guide prioritization and learning; they are not treated as guaranteed outcomes.
+Baselines and targets are synthetic assumptions, not measured results. Definitions, sources and review cadence are maintained in the [Product Metrics Baseline and Targets workbook](./Product-Metrics-Baseline-and-Targets.xlsx). Confirm population, observation windows and event definitions before interpreting actual KPI movement.
 
 ---
 
-## 7. Why These Metrics Matter
-
-### Self-Service Journey Completion
-
-Measures whether customers can complete the targeted digital journey successfully.
-
-This is a better product outcome than counting how many stories were completed.
-
-### Assisted-Service Contact Rate
-
-Measures whether customers still need agent support for journeys intended to be self-service.
-
-A lower rate supports both customer convenience and service-capacity efficiency.
-
-### Return / Refund Self-Service Completion
-
-Focuses on a high-friction journey where transparency and confidence are particularly important.
-
-### Journey Abandonment
-
-Helps identify whether customers start a digital journey but fail to finish it.
-
-### Journey CSAT
-
-Provides direct customer-experience evidence for targeted journeys.
-
-### Notification Engagement
-
-Tests whether proactive communication is reaching customers in a useful and actionable way.
-
----
-
-## 8. Quality & Operational Guardrails
+## 7. Quality & Operational Guardrails
 
 Product outcomes must not be improved by sacrificing release quality.
 
@@ -152,21 +118,13 @@ Detailed release-readiness criteria will be established later.
 
 ---
 
-## 9. Product Principles
+## 8. Product Principles
 
-Nova will use the following principles when prioritizing work:
-
-1. **Outcome over output** — completion of backlog items is not itself proof of customer or business value.
-2. **Reduce customer effort** — prioritize work that makes routine journeys easier to understand and complete.
-3. **Transparency before novelty** — clear status and actionable information may create more value than new feature breadth.
-4. **Measure what is released** — telemetry is part of the product, not an afterthought.
-5. **Learn incrementally** — use Sprint Reviews, analytics, and customer feedback to refine the backlog.
-6. **Protect quality** — security, privacy, accessibility, and operational stability are not traded for short-term velocity.
-7. **Make scope trade-offs** — lower-value scope can be deferred to protect higher-value outcomes within the fixed horizon and investment guardrail.
+Prioritize high-frequency customer friction, measurable outcomes and useful status information. Allocate capacity for telemetry, reliability, accessibility, privacy and security. Reorder or defer lower-value scope using customer feedback, product analytics and delivery evidence.
 
 ---
 
-## 10. Candidate Capability Themes
+## 9. Candidate Capability Themes
 
 The following are candidate product themes, not committed fixed scope:
 
@@ -183,7 +141,7 @@ These themes will later be decomposed and prioritized through the Product Backlo
 
 ---
 
-## 11. Non-Goals
+## 10. Non-Goals
 
 Project Nova is not intended to:
 
@@ -199,20 +157,13 @@ These boundaries prevent the initiative from becoming an uncontrolled platform-r
 
 ---
 
-## 12. Success Definition
+## 11. Success Assessment
 
-Project Nova will be considered successful if it demonstrates evidence that:
-
-- The targeted customer journeys have materially improved.
-- Product metrics move toward the approved outcome targets.
-- High-value capabilities are delivered within the six-month investment guardrails.
-- Release quality and operational controls are maintained.
-- Stakeholders can make evidence-based scope trade-offs.
-- The Product Backlog evolves based on real learning rather than remaining fixed because it was written at project start.
+At the end of the delivery horizon, assess each KPI against its target, record actual expenditure and remaining headroom against ₹125.00 lakh, verify release quality and operational acceptance, and document outstanding outcome gaps with owners and follow-up actions. A delivered backlog item is not evidence of a realized product benefit. If an observation window has not matured, report the result as pending rather than achieved.
 
 ---
 
-## 13. Measurement Responsibility
+## 12. Measurement Responsibility
 
 The Product Owner is accountable for ensuring product outcomes remain visible in prioritization.
 
@@ -221,21 +172,3 @@ Analytics / telemetry specialists support measurement design and data reliabilit
 Business stakeholders validate whether metric movement represents meaningful business value.
 
 The Scrum Master / Agile Delivery Lead ensures that product-outcome information is incorporated into delivery reviews and decision-making without turning the metrics into individual-performance measures.
-
----
-
-## 14. Relationship to Future Commits
-
-This commit establishes **why Nova exists and how success will be measured**.
-
-Subsequent commits will define:
-
-- Team and stakeholder governance.
-- Product roadmap.
-- Epics and Product Backlog.
-- Prioritization model.
-- Capacity and sprint-level financial controls.
-- Sprint execution metrics.
-- Customer-feedback-driven reprioritization.
-- Release readiness.
-- Final product / business outcome assessment.
