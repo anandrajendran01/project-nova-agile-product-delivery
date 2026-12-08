@@ -16,17 +16,7 @@
 
 ## 1. Purpose
 
-Project Nova demonstrates how a product-oriented Agile initiative can be governed without treating every backlog change as a formal project change request.
-
-The project operates with:
-
-- A stable six-month delivery horizon.
-- A stable cross-functional team.
-- A two-week sprint cadence.
-- A controlled investment envelope.
-- A prioritized Product Backlog that can evolve based on customer, business, technical, and operational learning.
-
-The project therefore manages **investment and outcomes more tightly than detailed scope**.
+This document establishes the product boundaries, delivery assumptions, investment authorization and escalation thresholds applicable to Project Nova. Material deviations from these guardrails require review by the designated governance authority.
 
 ---
 
@@ -88,7 +78,7 @@ The approved synthetic investment envelope for the six-month initiative is:
 
 **₹1.25 Crore**
 
-This is an **investment guardrail**, not a predictive BAC in the Project Atlas sense.
+The authorized investment envelope for the six-month initiative is ₹125.00 lakh. The detailed consumption forecast and available investment headroom are maintained in the Sprint Capacity, Cost and Forecast workbook.
 
 The envelope is intended to cover the planned Nova delivery horizon, including:
 
@@ -217,7 +207,7 @@ Potential outcome categories include:
 - Improved notification engagement.
 - Improved customer satisfaction for selected journeys.
 
-Exact KPI baselines and targets will be established in a later commit rather than invented in this assumptions document.
+[Product Brief and Outcome Framework](./Product-Brief-and-Outcome-Framework.md)
 
 ---
 
