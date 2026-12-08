@@ -368,4 +368,3 @@ This governance model establishes decision boundaries before:
 - Customer-feedback reprioritization.
 - Release decisions.
 
-Later commits should reference these authority boundaries rather than inventing new decision rules.
