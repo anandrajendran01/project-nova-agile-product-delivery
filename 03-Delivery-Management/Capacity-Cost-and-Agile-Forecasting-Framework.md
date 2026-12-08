@@ -321,26 +321,3 @@ At every Product & Investment Review, stakeholders should be able to answer:
 8. What scope / sequencing trade-off would best protect value?
 9. Are quality or product outcomes being sacrificed to hit a forecast?
 10. Does any decision exceed the team's investment or governance authority?
-
----
-
-## 14. Relationship to Next Commit
-
-Commit #8 will introduce actual Sprint 1–2 delivery evidence.
-
-At that point Nova will move from:
-
-**Planning assumption → empirical delivery evidence**
-
-and we will begin comparing:
-
-- Planned vs actual capacity.
-- Selected vs completed work.
-- Sprint Goals.
-- Velocity / throughput.
-- Carry-over.
-- defects.
-- actual cost.
-- release forecast confidence.
-
-The original forecast will remain visible rather than being rewritten after the fact.
