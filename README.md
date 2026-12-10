@@ -2,96 +2,68 @@
 
 ## Agile Digital Customer Experience Enhancement
 
-**Delivery Model:** Scrum / Agile  
-**Duration:** 6 Months  
-**Core Cross-Functional Team:** 10 Members  
-**Sprint Cadence:** 2 Weeks  
-**Planned Sprints:** 12  
-**Product Area:** Digital Customer Self-Service  
-**Investment Model:** Fixed team / timebox with prioritized variable scope  
-**Status:** Portfolio Case Study
+| Initiative profile | Planning position |
+|---|---|
+| Delivery model | Scrum |
+| Delivery horizon | Approximately six months; 12 two-week Sprints (24 weeks) |
+| Core Scrum Team | 10 members: 1 Product Owner, 1 Scrum Master, 8 Developers |
+| Investment envelope | ₹125.00 lakh |
+| Initial planned consumption | ₹117.00 lakh |
+| Investment headroom | ₹8.00 lakh |
+| Status | Sprint 2 complete; R1 forecast at risk |
 
 ## Project Overview
 
-Project Nova is an independent project-management and Agile-delivery case study demonstrating the end-to-end delivery of a digital customer experience enhancement using Scrum.
+Project Nova is an independent, synthetic case study of a digital customer self-service enhancement. The initiative focuses on post-purchase order visibility, returns and refunds, proactive notifications, preferences and contextual self-service guidance.
 
-The initiative enhances an existing customer self-service platform by improving order visibility, returns and refund journeys, proactive notifications, customer preferences, and service transparency.
+## Business Context and Product Goal
 
-Project Nova covers the planning, execution and governance of a six-month digital customer experience initiative, including product prioritization, incremental delivery, financial forecasting, enterprise dependency management, release readiness and product outcome measurement.
+Incomplete status information and fragmented post-purchase journeys create avoidable assisted-service demand and customer effort. Nova aims to improve the transparency, reliability and completion of targeted self-service journeys while maintaining security, privacy, accessibility and operational quality.
 
-## Business Context
+## Target Outcomes
 
-The existing digital customer-service experience has functional gaps that drive avoidable contact-center demand, inconsistent status visibility, manual follow-up, and customer frustration.
+| Metric | Synthetic baseline | Six-month target |
+|---|---:|---:|
+| Targeted self-service completion | 62% | ≥75% |
+| Assisted-service contact rate | 18.5% | ≤13.5% |
+| Return/refund self-service completion | 64% | ≥80% |
+| Targeted journey abandonment | 23% | ≤14% |
+| Journey CSAT | 3.7/5 | ≥4.2/5 |
+| Proactive notification engagement | 38% | ≥50% |
 
-Project Nova aims to improve customer self-service while reducing operational effort and increasing digital completion of priority service journeys.
+Targets are planning assumptions. As of Sprint 2 close, no production release has occurred and outcome actuals remain unmeasured.
 
-## Product Outcomes
+## Delivery and Release Approach
 
-The initiative will target measurable improvement in:
+A stable cross-functional team delivers usable Increments within two-week Sprints. Product Backlog ordering adapts to customer evidence, technical dependencies, quality and capacity within the authorized investment and delivery horizon.
 
-- Digital completion of priority customer-service journeys.
-- Order and return status transparency.
-- Customer notification effectiveness.
-- Reduction in avoidable service-contact volume.
-- Release predictability and delivery flow.
-- Production quality and customer experience.
+| Release | Forecast anchor | Focus |
+|---|---|---|
+| R1 | End of Sprint 4 | Visibility foundation |
+| R2 | End of Sprint 8 | Self-service resolution expansion |
+| R3 | End of Sprint 12 | Optimization and scale |
 
-## Delivery Approach
+Release scope and timing remain subject to delivery evidence and production authorization.
 
-Project Nova uses Scrum with a two-week sprint cadence and a prioritized Product Backlog.
+## Delivery Position — Sprint 2 Close
 
-The delivery model is based on:
+**Reporting cut-off:** 01 February 2026 (synthetic calendar). Two Sprints completed; both Sprint Goals achieved. 24 of 29 selected SP completed; 28 SP remain in the original R1 candidate scope. R1 is at risk against the S4 forecast anchor. Forecast total cost is ₹117.30 lakh, within the ₹125.00 lakh authorization. No production release yet.
 
-- A stable cross-functional team.
-- Product Owner-led backlog prioritization.
-- Sprint Goals rather than task-level commitment.
-- Incremental product delivery.
-- Empirical planning using capacity, velocity, quality, and outcome data.
-- Continuous refinement and reprioritization.
-- Explicit dependency, risk, and release governance.
-- Controlled production rollout and post-release stabilization.
+[Latest delivery and investment review](./03-Delivery-Management/Sprint-1-2-Delivery-and-Investment-Review.md) · [Execution and forecast workbook](./03-Delivery-Management/Sprint-1-2-Execution-and-Forecast.xlsx)
 
-Detailed scope is expected to evolve as the team learns. Material changes to investment, delivery window, regulatory obligations, or major external commitments require governance; ordinary backlog reprioritization does not require predictive-style change control.
+## Artifact Index
 
-## Project Management Areas Demonstrated
+| Area | Key artifacts |
+|---|---|
+| [Project overview](./00-Project-Overview/) | [Guardrails](./00-Project-Overview/Project-Assumptions-and-Investment-Guardrails.md), [delivery model](./00-Project-Overview/Agile-Delivery-Model.md), [product brief](./00-Project-Overview/Product-Brief-and-Outcome-Framework.md), [metrics workbook](./00-Project-Overview/Product-Metrics-Baseline-and-Targets.xlsx) |
+| [Governance](./01-Governance/) | [Decision rights and governance](./01-Governance/Team-Stakeholder-and-Governance-Model.md), [working agreements](./01-Governance/Team-Working-Agreements.md), [governance register](./01-Governance/Stakeholder-and-Governance-Register.xlsx) |
+| [Product planning](./02-Product-Planning/) | [Roadmap strategy](./02-Product-Planning/Product-Roadmap-and-Release-Strategy.md), [roadmap workbook](./02-Product-Planning/Product-Roadmap-and-Release-Plan.xlsx), [backlog policy](./02-Product-Planning/Product-Backlog-Prioritization-and-Quality-Commitments.md), [product backlog](./02-Product-Planning/Product-Backlog-and-Prioritization.xlsx) |
+| [Delivery management](./03-Delivery-Management/) | [Capacity and forecasting framework](./03-Delivery-Management/Capacity-Cost-and-Agile-Forecasting-Framework.md), [forecast workbook](./03-Delivery-Management/Sprint-Capacity-Cost-and-Forecast.xlsx) |
 
-**Product Vision & Outcomes**  
-Business problem, customer outcomes, value hypotheses, success measures, and product goals.
+## Portfolio Scope
 
-**Backlog Management**  
-Epics, features, user stories, acceptance criteria, prioritization, refinement, Definition of Ready, and Definition of Done.
-
-**Sprint & Release Planning**  
-Capacity planning, sprint goals, release forecasting, dependencies, and incremental delivery.
-
-**Agile Metrics & Forecasting**  
-Velocity, throughput, carry-over, sprint-goal achievement, burn-up, defect trends, release confidence, and forecast ranges.
-
-**Stakeholder & Product Governance**  
-Product Owner accountability, stakeholder engagement, decision rights, demos, reviews, escalation, and product decisions.
-
-**Risk & Dependency Management**  
-Cross-team dependencies, technical risks, operational constraints, release risks, and action ownership.
-
-**Financial Guardrails**  
-Team-based cost model, investment tracking, forecast-to-complete, investment headroom, and cost-per-sprint / release visibility.
-
-**Quality & Release Management**  
-Definition of Done, test automation, defect governance, non-functional acceptance, release readiness, production rollout, and hypercare.
-
-**Continuous Improvement**  
-Retrospectives, root-cause analysis, flow improvements, working agreements, and measurable delivery improvement.
+This case study demonstrates product prioritization, Agile delivery governance, empirical forecasting, investment management, technical dependency coordination, release readiness and outcome measurement. Execution evidence is maintained in dated delivery snapshots; product results are recorded only when simulated production measurement evidence becomes available.
 
 ## Portfolio Disclaimer
 
-This is an **independent portfolio case study** created to demonstrate practical Project, Program, and Agile Delivery Management knowledge.
-
-Organization names, financial information, product data, customer metrics, schedules, resources, risks, issues, sprint metrics, and delivery outcomes used in this repository are simulated for portfolio purposes.
-
-The case study reflects generally applicable delivery practices and professional experience, but it does **not** reproduce or disclose confidential information belonging to any current or former employer, customer, or client.
-
-## Repository Status
-
-**Current Stage:** Initialization
-
-Artifacts will be added progressively as the simulated product initiative moves through product framing, Agile planning, sprint execution, release forecasting, production readiness, rollout, stabilization, and closure / benefits handover.
+All organizational, financial, product, customer, schedule, resource, risk, issue, delivery and outcome data in this repository are simulated for independent portfolio purposes. The case study does not reproduce or disclose confidential information belonging to any current or former employer, customer or client. It is not a claim of actual commercial project delivery.
