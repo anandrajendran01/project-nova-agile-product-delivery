@@ -10,7 +10,7 @@
 | Investment envelope | ₹125.00 lakh |
 | Initial planned consumption | ₹117.00 lakh |
 | Investment headroom | ₹8.00 lakh |
-| Status | Sprint 2 complete; R1 forecast at risk |
+| Status | Sprint 3 complete; R1 conditional recovery (Amber) |
 
 ## Project Overview
 
@@ -31,7 +31,7 @@ Incomplete status information and fragmented post-purchase journeys create avoid
 | Journey CSAT | 3.7/5 | ≥4.2/5 |
 | Proactive notification engagement | 38% | ≥50% |
 
-Targets are planning assumptions. As of Sprint 2 close, no production release has occurred and outcome actuals remain unmeasured.
+Targets are planning assumptions. As of Sprint 3 close, no production release has occurred and outcome actuals remain unmeasured.
 
 ## Delivery and Release Approach
 
@@ -45,11 +45,13 @@ A stable cross-functional team delivers usable Increments within two-week Sprint
 
 Release scope and timing remain subject to delivery evidence and production authorization.
 
-## Delivery Position — Sprint 2 Close
+## Delivery Position — Sprint 3 Close
 
-**Reporting cut-off:** 01 February 2026 (synthetic calendar). Two Sprints completed; both Sprint Goals achieved. 24 of 29 selected SP completed; 28 SP remain in the original R1 candidate scope. R1 is at risk against the S4 forecast anchor. Forecast total cost is ₹117.30 lakh, within the ₹125.00 lakh authorization. No production release yet.
+**Reporting cut-off:** 15 February 2026 (synthetic calendar). Three Sprints completed; all Sprint Goals achieved. 37 unique SP completed across 42 selected SP (including five reselected SP). The monitoring dashboard defect has been resolved. The Product Owner deferred a five-point optional mobile enhancement, retaining mandatory mobile and accessibility controls. Original R1 candidate scope was 52 SP; current scope is 47 SP, with 10 SP remaining. R1 confidence is Medium / Amber; release readiness and production authorization remain pending. Forecast total cost is ₹117.47 lakh, within the ₹125.00 lakh authorization. No production release yet.
 
-[Latest delivery and investment review](./03-Delivery-Management/Sprint-1-2-Delivery-and-Investment-Review.md) · [Execution and forecast workbook](./03-Delivery-Management/Sprint-1-2-Execution-and-Forecast.xlsx)
+[Latest delivery and investment review](./03-Delivery-Management/Sprint-3-Delivery-Recovery-and-Investment-Review.md) · [Execution and recovery forecast workbook](./03-Delivery-Management/Sprint-3-Execution-and-Recovery-Forecast.xlsx)
+
+[Previous Sprint 1–2 delivery review](./03-Delivery-Management/Sprint-1-2-Delivery-and-Investment-Review.md) · [Sprint 1–2 execution snapshot](./03-Delivery-Management/Sprint-1-2-Execution-and-Forecast.xlsx)
 
 ## Artifact Index
 
