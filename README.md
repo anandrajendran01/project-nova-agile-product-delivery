@@ -10,7 +10,7 @@
 | Investment envelope | ₹125.00 lakh |
 | Initial planned consumption | ₹117.00 lakh |
 | Investment headroom | ₹8.00 lakh |
-| Status | Sprint 3 complete; R1 conditional recovery (Amber) |
+| Status | Sprint 5 complete; R1 live and stabilized; R2 at risk |
 
 ## Project Overview
 
@@ -31,7 +31,7 @@ Incomplete status information and fragmented post-purchase journeys create avoid
 | Journey CSAT | 3.7/5 | ≥4.2/5 |
 | Proactive notification engagement | 38% | ≥50% |
 
-Targets are planning assumptions. As of Sprint 3 close, no production release has occurred and outcome actuals remain unmeasured.
+Targets are planning assumptions. As of Sprint 5 close, R1 is live and stabilization has exited; the first full post-release outcome cohort has not matured and comparable actuals remain pending.
 
 ## Delivery and Release Approach
 
@@ -39,17 +39,21 @@ A stable cross-functional team delivers usable Increments within two-week Sprint
 
 | Release | Forecast anchor | Focus |
 |---|---|---|
-| R1 | End of Sprint 4 | Visibility foundation |
+| R1 | End of Sprint 4 — achieved 01 March | Visibility foundation |
 | R2 | End of Sprint 8 | Self-service resolution expansion |
 | R3 | End of Sprint 12 | Optimization and scale |
 
 Release scope and timing remain subject to delivery evidence and production authorization.
 
-## Delivery Position — Sprint 3 Close
+## Delivery Position — Sprint 5 Close
 
-**Reporting cut-off:** 15 February 2026 (synthetic calendar). Three Sprints completed; all Sprint Goals achieved. 37 unique SP completed across 42 selected SP (including five reselected SP). The monitoring dashboard defect has been resolved. The Product Owner deferred a five-point optional mobile enhancement, retaining mandatory mobile and accessibility controls. Original R1 candidate scope was 52 SP; current scope is 47 SP, with 10 SP remaining. R1 confidence is Medium / Amber; release readiness and production authorization remain pending. Forecast total cost is ₹117.47 lakh, within the ₹125.00 lakh authorization. No production release yet.
+**Reporting cut-off:** 15 March 2026 (synthetic calendar). Five Sprints completed; all Sprint Goals achieved. 58 unique SP completed across 63 selected SP (including five reselected SP). R1 revised scope 47 SP complete; stabilization exited 08 March following 99.96% observed availability over seven days at full eligible exposure. R2 discovery completed (11 SP); 44 of 55 candidate SP remain against a descriptive 30–39 SP delivery range across S6–S8. R2 Low / At risk; refund visibility prioritized, API and notification dependencies remain unresolved. Forecast total cost ₹118.54 lakh; forecast headroom ₹6.46 lakh. No validated comparable product outcome actuals yet.
 
-[Latest delivery and investment review](./03-Delivery-Management/Sprint-3-Delivery-Recovery-and-Investment-Review.md) · [Execution and recovery forecast workbook](./03-Delivery-Management/Sprint-3-Execution-and-Recovery-Forecast.xlsx)
+[Latest delivery and investment review](./03-Delivery-Management/Sprint-5-Delivery-and-Investment-Review.md) · [Sprint 5 execution and forecast](./03-Delivery-Management/Sprint-5-Execution-and-R2-Forecast.xlsx) · [R2 discovery and prioritization decision](./02-Product-Planning/R2-Discovery-and-Prioritization-Decision.md) · [R1 stabilization exit](./04-Release-Management/R1-Stabilization-Exit.md)
+
+[Previous Sprint 4 delivery review](./03-Delivery-Management/Sprint-4-Delivery-and-Investment-Review.md) · [Sprint 4 execution snapshot](./03-Delivery-Management/Sprint-4-Execution-and-R1-Forecast.xlsx) · [R1 release readiness and rollout](./04-Release-Management/R1-Release-Readiness-and-Rollout.md)
+
+[Previous Sprint 3 delivery review](./03-Delivery-Management/Sprint-3-Delivery-Recovery-and-Investment-Review.md) · [Sprint 3 execution snapshot](./03-Delivery-Management/Sprint-3-Execution-and-Recovery-Forecast.xlsx)
 
 [Previous Sprint 1–2 delivery review](./03-Delivery-Management/Sprint-1-2-Delivery-and-Investment-Review.md) · [Sprint 1–2 execution snapshot](./03-Delivery-Management/Sprint-1-2-Execution-and-Forecast.xlsx)
 
@@ -61,6 +65,7 @@ Release scope and timing remain subject to delivery evidence and production auth
 | [Governance](./01-Governance/) | [Decision rights and governance](./01-Governance/Team-Stakeholder-and-Governance-Model.md), [working agreements](./01-Governance/Team-Working-Agreements.md), [governance register](./01-Governance/Stakeholder-and-Governance-Register.xlsx) |
 | [Product planning](./02-Product-Planning/) | [Roadmap strategy](./02-Product-Planning/Product-Roadmap-and-Release-Strategy.md), [roadmap workbook](./02-Product-Planning/Product-Roadmap-and-Release-Plan.xlsx), [backlog policy](./02-Product-Planning/Product-Backlog-Prioritization-and-Quality-Commitments.md), [product backlog](./02-Product-Planning/Product-Backlog-and-Prioritization.xlsx) |
 | [Delivery management](./03-Delivery-Management/) | [Capacity and forecasting framework](./03-Delivery-Management/Capacity-Cost-and-Agile-Forecasting-Framework.md), [forecast workbook](./03-Delivery-Management/Sprint-Capacity-Cost-and-Forecast.xlsx) |
+| [Release management](./04-Release-Management/) | [R1 release readiness and rollout](./04-Release-Management/R1-Release-Readiness-and-Rollout.md) |
 
 ## Portfolio Scope
 
