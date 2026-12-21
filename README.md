@@ -10,7 +10,7 @@
 | Investment envelope | ₹125.00 lakh |
 | Initial planned consumption | ₹117.00 lakh |
 | Investment headroom | ₹8.00 lakh |
-| Status | Sprint 6 complete; R1 live and stabilized; R2 Amber |
+| Status | Sprint 7 complete; R1 live and stabilized; R2 Amber |
 
 ## Project Overview
 
@@ -31,7 +31,7 @@ Incomplete status information and fragmented post-purchase journeys create avoid
 | Journey CSAT | 3.7/5 | ≥4.2/5 |
 | Proactive notification engagement | 38% | ≥50% |
 
-Targets are planning assumptions. As of Sprint 6 close, R1 is live and stabilized; the first full post-release cohort has closed, with validation and assisted-contact attribution pending.
+Targets are planning assumptions for the overall product. The first comparable R1 cohort has been validated; R1-only outcomes are reported separately from overall target attainment.
 
 ## Delivery and Release Approach
 
@@ -45,11 +45,22 @@ A stable cross-functional team delivers usable Increments within two-week Sprint
 
 Release scope and timing remain subject to delivery evidence and production authorization.
 
-## Delivery Position — Sprint 6 Close
+## Delivery Position — Sprint 7 Close
 
-**Reporting cut-off:** 29 March 2026 (synthetic calendar). Six Sprints completed; all Sprint Goals achieved. 68 unique SP completed across 73 selected SP. R1 live and stabilized. R2 revised scope 44 SP (11 SP deferred under DEC-006); 21 SP completed including discovery, 23 SP remaining against descriptive 20–26 SP forecast. Refund read adapter and visibility integrated in pre-production; return initiation write contract remains at risk. R2 Medium / Amber; no R2 production authorization. Forecast total cost ₹118.96 lakh; headroom ₹6.04 lakh. Comparable outcome actuals pending validation.
+**Reporting cut-off:** 12 April 2026 (synthetic calendar). Seven Sprints completed; all Sprint Goals achieved. 81 unique SP completed across 86 selected SP. R1 live and stabilized; first comparable R1 outcome cohort validated. R2 revised scope 44 SP (11 SP deferred under DEC-006); 34 SP completed including discovery, 10 SP remaining against a descriptive 10–13 SP forecast for S8. Return eligibility and initiation with transaction-integrity controls integrated in pre-production. R2 Medium / Amber; production readiness and authorization remain pending. Forecast total cost ₹118.98 lakh; headroom ₹6.02 lakh.
 
-[Latest delivery review](./03-Delivery-Management/Sprint-6-Delivery-and-Investment-Review.md) · [Sprint 6 execution and forecast](./03-Delivery-Management/Sprint-6-Execution-and-R2-Recovery-Forecast.xlsx) · [R2 architecture and scope decision](./02-Product-Planning/R2-Architecture-and-Scope-Decision.md)
+| Comparable R1 metric | Pre-release cohort | Post-release cohort |
+|---|---:|---:|
+| Self-service completion | 65.20% | 71.36% |
+| Assisted-service contact rate | 18.00% | 15.00% |
+| Journey abandonment | 21.40% | 16.85% |
+| Journey CSAT | 3.71/5 | 4.00/5 |
+
+The R1-only comparison uses matched 28-day observation windows with matured contact attribution; it shows directional improvement, not causal attribution or overall six-month target attainment. Returns/refunds and notification outcomes remain unmeasured for the relevant new capabilities.
+
+[Latest delivery review](./03-Delivery-Management/Sprint-7-Delivery-and-Investment-Review.md) · [Sprint 7 execution, R2 forecast and R1 outcomes](./03-Delivery-Management/Sprint-7-Execution-R2-Forecast-and-R1-Outcomes.xlsx) · [R2 transaction integrity](./02-Product-Planning/R2-Return-Initiation-Transaction-Integrity.md) · [R1 product outcome assessment](./04-Release-Management/R1-Product-Outcome-Assessment.md)
+
+[Previous Sprint 6 delivery review](./03-Delivery-Management/Sprint-6-Delivery-and-Investment-Review.md) · [Sprint 6 execution and forecast](./03-Delivery-Management/Sprint-6-Execution-and-R2-Recovery-Forecast.xlsx) · [R2 architecture and scope decision](./02-Product-Planning/R2-Architecture-and-Scope-Decision.md)
 
 [Previous Sprint 5 delivery review](./03-Delivery-Management/Sprint-5-Delivery-and-Investment-Review.md) · [Sprint 5 execution and forecast](./03-Delivery-Management/Sprint-5-Execution-and-R2-Forecast.xlsx) · [R2 discovery and prioritization decision](./02-Product-Planning/R2-Discovery-and-Prioritization-Decision.md) · [R1 stabilization exit](./04-Release-Management/R1-Stabilization-Exit.md)
 
@@ -71,7 +82,7 @@ Release scope and timing remain subject to delivery evidence and production auth
 
 ## Portfolio Scope
 
-This case study demonstrates product prioritization, Agile delivery governance, empirical forecasting, investment management, technical dependency coordination, release readiness and outcome measurement. Execution evidence is maintained in dated delivery snapshots; product results are recorded only when simulated production measurement evidence becomes available.
+This case study demonstrates product prioritization, Agile delivery governance, empirical forecasting, investment management, technical dependency coordination, release readiness and outcome measurement. Execution evidence is maintained in dated delivery snapshots; product results are recorded when the relevant simulated production measurement cohorts have matured and been validated.
 
 ## Portfolio Disclaimer
 
