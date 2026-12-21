@@ -10,7 +10,7 @@
 | Investment envelope | ₹125.00 lakh |
 | Initial planned consumption | ₹117.00 lakh |
 | Investment headroom | ₹8.00 lakh |
-| Status | Sprint 5 complete; R1 live and stabilized; R2 at risk |
+| Status | Sprint 6 complete; R1 live and stabilized; R2 Amber |
 
 ## Project Overview
 
@@ -31,7 +31,7 @@ Incomplete status information and fragmented post-purchase journeys create avoid
 | Journey CSAT | 3.7/5 | ≥4.2/5 |
 | Proactive notification engagement | 38% | ≥50% |
 
-Targets are planning assumptions. As of Sprint 5 close, R1 is live and stabilization has exited; the first full post-release outcome cohort has not matured and comparable actuals remain pending.
+Targets are planning assumptions. As of Sprint 6 close, R1 is live and stabilized; the first full post-release cohort has closed, with validation and assisted-contact attribution pending.
 
 ## Delivery and Release Approach
 
@@ -45,11 +45,13 @@ A stable cross-functional team delivers usable Increments within two-week Sprint
 
 Release scope and timing remain subject to delivery evidence and production authorization.
 
-## Delivery Position — Sprint 5 Close
+## Delivery Position — Sprint 6 Close
 
-**Reporting cut-off:** 15 March 2026 (synthetic calendar). Five Sprints completed; all Sprint Goals achieved. 58 unique SP completed across 63 selected SP (including five reselected SP). R1 revised scope 47 SP complete; stabilization exited 08 March following 99.96% observed availability over seven days at full eligible exposure. R2 discovery completed (11 SP); 44 of 55 candidate SP remain against a descriptive 30–39 SP delivery range across S6–S8. R2 Low / At risk; refund visibility prioritized, API and notification dependencies remain unresolved. Forecast total cost ₹118.54 lakh; forecast headroom ₹6.46 lakh. No validated comparable product outcome actuals yet.
+**Reporting cut-off:** 29 March 2026 (synthetic calendar). Six Sprints completed; all Sprint Goals achieved. 68 unique SP completed across 73 selected SP. R1 live and stabilized. R2 revised scope 44 SP (11 SP deferred under DEC-006); 21 SP completed including discovery, 23 SP remaining against descriptive 20–26 SP forecast. Refund read adapter and visibility integrated in pre-production; return initiation write contract remains at risk. R2 Medium / Amber; no R2 production authorization. Forecast total cost ₹118.96 lakh; headroom ₹6.04 lakh. Comparable outcome actuals pending validation.
 
-[Latest delivery and investment review](./03-Delivery-Management/Sprint-5-Delivery-and-Investment-Review.md) · [Sprint 5 execution and forecast](./03-Delivery-Management/Sprint-5-Execution-and-R2-Forecast.xlsx) · [R2 discovery and prioritization decision](./02-Product-Planning/R2-Discovery-and-Prioritization-Decision.md) · [R1 stabilization exit](./04-Release-Management/R1-Stabilization-Exit.md)
+[Latest delivery review](./03-Delivery-Management/Sprint-6-Delivery-and-Investment-Review.md) · [Sprint 6 execution and forecast](./03-Delivery-Management/Sprint-6-Execution-and-R2-Recovery-Forecast.xlsx) · [R2 architecture and scope decision](./02-Product-Planning/R2-Architecture-and-Scope-Decision.md)
+
+[Previous Sprint 5 delivery review](./03-Delivery-Management/Sprint-5-Delivery-and-Investment-Review.md) · [Sprint 5 execution and forecast](./03-Delivery-Management/Sprint-5-Execution-and-R2-Forecast.xlsx) · [R2 discovery and prioritization decision](./02-Product-Planning/R2-Discovery-and-Prioritization-Decision.md) · [R1 stabilization exit](./04-Release-Management/R1-Stabilization-Exit.md)
 
 [Previous Sprint 4 delivery review](./03-Delivery-Management/Sprint-4-Delivery-and-Investment-Review.md) · [Sprint 4 execution snapshot](./03-Delivery-Management/Sprint-4-Execution-and-R1-Forecast.xlsx) · [R1 release readiness and rollout](./04-Release-Management/R1-Release-Readiness-and-Rollout.md)
 
